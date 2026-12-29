@@ -1,8 +1,8 @@
 # Fake Heart Rate — Android ARM64 project
 
 Target requested:
-- Geometry Dash Android: 2.2.145 (user-reported)
-- Geode: v6.2.0 (shown in user's screenshot)
+- Geometry Dash Android: 2.2.145 
+- Geode: v6.2.0
 - ABI: Android ARM64
 
 ## Status — NOT RELEASE READY
@@ -26,3 +26,4 @@ https://github.com/geode-sdk/build-geode-mod
 - Small fluctuations to avoid a perfectly linear counter.
 - Drag HUD with touch and persist X/Y.
 - Settings for visibility, minimum BPM, maximum BPM, and reset position.
+-All By OwnerOnYT
