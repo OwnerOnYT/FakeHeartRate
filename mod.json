@@ -1,0 +1,11 @@
+{
+  "geode": "v6.2.0",
+  "gd": {
+    "android": "2.2.145"
+  },
+  "id": "bro.fake-heart-rate",
+  "name": "Fake Heart Rate",
+  "version": "v1.0.0",
+  "developer": "FakeHeartRate",
+  "description": "A fake heart-rate HUD that increases with level progress."
+}
